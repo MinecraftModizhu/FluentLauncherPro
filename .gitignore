@@ -1,0 +1,22 @@
+# FluentLauncherPro repository root
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.log
+*.cache
+*.pdb
+*.dll
+*.exe
+*.zip
+*.msix
+*.appx
+*.pfx
+# Bundled runtime binaries below are intentional and must be committed
+!FluentLauncher/Natsurainko.FluentLauncher/Terracotta/terracotta.exe
+!FluentLauncher/Natsurainko.FluentLauncher/Terracotta/VCRUNTIME140.DLL
+# Generated installer payload (build artifact, ~216 MB)
+installer/payload.zip
+installer/out/
+installer/setupui-publish/
